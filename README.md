@@ -1,0 +1,2 @@
+# Kane-County-Assessor-Guide-How-Homeowners-Can-Reduce-Property-Taxes
+The Kane County Assessor determines property values used to calculate annual taxes, but assessment errors can lead to overpayment. Homeowners should review assessments, compare market values, and consider appeals when appropriate. Professional property tax consultants can help identify over-assessments and secure valuable property tax savings.
